@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom';
 import { TRACK_ICONS } from './PixelIcons';
 
-export default function TrackCard({ category, count }) {
+export default function TrackCard({ category, count, countLabel = 'ARTICLE' }) {
   const Icon = TRACK_ICONS[category.icon];
-  const meta = count == null ? 'EXPLORE' : `${count} ${count === 1 ? 'ARTICLE' : 'ARTICLES'}`;
+  const meta = count == null
+    ? 'EXPLORE'
+    : `${count} ${countLabel}${count === 1 ? '' : 'S'}`;
   return (
     <Link
       to={category.path}

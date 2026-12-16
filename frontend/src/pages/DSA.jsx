@@ -1,5 +1,5 @@
-import CategoryPage from './CategoryPage';
+import LearningCatalog from './LearningCatalog';
 
 export default function DSA() {
-  return <CategoryPage id="dsa" />;
+  return <LearningCatalog type="dsa" />;
 }

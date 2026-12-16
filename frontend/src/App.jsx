@@ -5,6 +5,7 @@ import Header from './components/Header';
 import Home from './pages/Home';
 import Articles from './pages/Articles';
 import Article from './pages/Article';
+import LearningCatalog from './pages/LearningCatalog';
 import DSA from './pages/DSA';
 import SystemDesign from './pages/SystemDesign';
 import AI from './pages/AI';
@@ -33,7 +34,11 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/blog" element={<Articles />} />
           <Route path="/blog/:slug" element={<Article />} />
+          <Route path="/languages" element={<LearningCatalog type="languages" />} />
+          <Route path="/languages/:language" element={<LearningCatalog type="languages" />} />
+          <Route path="/languages/:language/:topic" element={<LearningCatalog type="languages" />} />
           <Route path="/dsa" element={<DSA />} />
+          <Route path="/dsa/:topic" element={<LearningCatalog type="dsa" />} />
           <Route path="/system-design" element={<SystemDesign />} />
           <Route path="/ai" element={<AI />} />
           <Route path="/engineering" element={<Engineering />} />
